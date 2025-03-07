@@ -1,3 +1,3 @@
 Welcome to the Obstacle API wiki!
 
-wow
+[wow](./This-is-crazy.md)
